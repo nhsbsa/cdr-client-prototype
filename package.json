@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "engines": {
-    "node": "20.x",
+    "node": "24.x",
     "npm": "10.x"
   },
   "scripts": {
@@ -19,7 +19,7 @@
     "accessible-autocomplete": "^3.0.1",
     "basic-auth": "^2.0.1",
     "dotenv": "^16.5.0",
-    "express": "^5.2.0",
+    "express": "^5.3.0",
     "jquery": "^3.7.1",
     "jquery.fancytree": "^2.38.5",
     "nhsuk-frontend": "^10.6.1",
